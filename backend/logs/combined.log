@@ -1,0 +1,372 @@
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 20:20:19"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 20:20:19"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 20:20:19"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 20:20:19"}
+{"cause":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"localhost:27017":{"$clusterTime":null,"address":"localhost:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":4784742,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":null,"stale":false,"type":"Unknown"},"errorLabelSet":{},"level":"error","message":"Failed to connect to MongoDB: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{"localhost:27017":{"$clusterTime":null,"address":"localhost:27017","arbiters":[],"electionId":null,"error":{"beforeHandshake":false,"errorLabelSet":{}},"hosts":[],"iscryptd":false,"lastUpdateTime":4784742,"lastWriteDate":0,"logicalSessionTimeoutMinutes":null,"maxBsonObjectSize":null,"maxMessageSizeBytes":null,"maxWireVersion":0,"maxWriteBatchSize":null,"me":null,"minRoundTripTime":0,"minWireVersion":0,"passives":[],"primary":null,"roundTripTime":-1,"setName":null,"setVersion":null,"tags":{},"topologyVersion":null,"type":"Unknown"}},"setName":null,"stale":false,"type":"Unknown"},"service":"predusk-backend","stack":"MongooseServerSelectionError: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017\n    at _handleConnectionErrors (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongoose\\lib\\connection.js:1165:11)\n    at NativeConnection.openUri (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongoose\\lib\\connection.js:1096:11)\n    at async Database.connect (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\config\\database.js:29:7)","timestamp":"2025-08-31 20:20:24"}
+{"level":"warn","message":"Database connection failed, running in offline mode:","service":"predusk-backend","timestamp":"2025-08-31 20:20:24"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 20:38:10"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 20:38:10"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 20:38:10"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 20:38:10"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 20:38:10"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 20:38:10"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:38:35"}
+{"level":"info","message":"New user registered: ankitkumarrishu2911@gmail.com","service":"predusk-backend","timestamp":"2025-08-31 20:39:12"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:39:12"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:39:12"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:39:21"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:39:21"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {\"skills\":{\"$in\":[\"javascript\"]}}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:39:27"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:39:31"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:39:31"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:39:31"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:39:31"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:39:39"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:39:39"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:39:50"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:39:50"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:40:22"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:40:22"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:05"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:08"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:10"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:12"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:15"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:17"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:20"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:23"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:25"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:27"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:41:28"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:41:53"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:41:53"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:41:57"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:41:57"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:41:57"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:41:57"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 20:54:30"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 20:54:31"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 20:54:31"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 20:54:31"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 20:54:31"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 20:54:31"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:54:40"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:54:42"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:54:42"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:55:26"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:55:28"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:34"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:55:34"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:56:02"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:56:04"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:56:09"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:56:09"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:56:09"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:56:09"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:35"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 10, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:39"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 20:59:39"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 20:59:39"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 20:59:39"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 21:02:43"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 21:02:43"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 21:02:43"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 21:02:43"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 21:02:43"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 21:02:43"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 21:02:50"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:02:50"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 21:02:50"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:02:50"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 21:02:50"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 1","service":"predusk-backend","timestamp":"2025-08-31 21:02:50"}
+{"level":"info","message":"Skill deleted successfully: 68b465a78d34b9f5b601f57c","service":"predusk-backend","timestamp":"2025-08-31 21:02:54"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:02:54"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:02:55"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:02:55"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:03:02"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:03:02"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:05:29"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:05:36"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:11:40"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:11:40"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:11:43"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:11:43"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:12:33"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 21:22:50"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 21:22:51"}
+{"level":"info","message":"🌍 Environment: test","service":"predusk-backend","timestamp":"2025-08-31 21:22:51"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 21:22:51"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 21:22:51"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 21:22:51"}
+{"level":"warn","message":"MongoDB disconnected","service":"predusk-backend","timestamp":"2025-08-31 21:22:51"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 21:22:52"}
+{"errorLabelSet":{},"level":"error","message":"Failed to connect to MongoDB: Topology is closed","service":"predusk-backend","stack":"MongoTopologyClosedError: Topology is closed\n    at Topology.close (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\src\\sdam\\topology.ts:513:36)\n    at MongoClient._close (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\src\\mongo_client.ts:810:14)\n    at MongoClient.close (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\src\\mongo_client.ts:750:7)\n    at NativeConnection.doClose (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongoose\\lib\\drivers\\node-mongodb-native\\connection.js:208:3)\n    at NativeConnection._close (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongoose\\lib\\connection.js:1253:9)\n    at Object.<anonymous> (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\tests\\auth.test.js:16:5)","timestamp":"2025-08-31 21:22:52"}
+{"level":"warn","message":"Database connection failed, running in offline mode:","service":"predusk-backend","timestamp":"2025-08-31 21:22:52"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 21:22:52"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 21:22:52"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 21:22:52"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 21:23:56"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 21:23:56"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 21:23:56"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 21:23:56"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 21:23:56"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 21:23:56"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:11"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:14"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:14"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:14"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:14"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:15"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:18"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:18"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:20"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:20"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:27"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:27"}
+{"level":"info","message":"User logged in: ankitkumarrishu2911@gmail.com","service":"predusk-backend","timestamp":"2025-08-31 21:24:50"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:50"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:50"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Top skills retrieved successfully. Limit: 5, Category: all","service":"predusk-backend","timestamp":"2025-08-31 21:24:59"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:25:01"}
+{"level":"info","message":"Projects retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:25:01"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:25:05"}
+{"level":"info","message":"Skills retrieved successfully. Filter: {}, Page: 1, Total: 0","service":"predusk-backend","timestamp":"2025-08-31 21:25:05"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 21:38:20"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 21:38:20"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 21:38:20"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 21:38:20"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 21:38:20"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 21:38:20"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 21:38:40"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 21:38:40"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 21:41:59"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 21:41:59"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 21:42:00"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:01:35"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:01:35"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:01:35"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:01:35"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:01:35"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:01:35"}
+{"level":"error","message":"Error registering user: AuthService is not a constructor","service":"predusk-backend","stack":"TypeError: AuthService is not a constructor\n    at C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\routes\\auth.js:47:25\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-08-31 22:02:10"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:07:52"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:07:52"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:07:52"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:07:52"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:07:52"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:07:52"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:08:44"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:08:44"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:08:44"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:08:44"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:08:44"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:08:44"}
+{"level":"error","message":"Error registering user: AuthService is not a constructor","service":"predusk-backend","stack":"TypeError: AuthService is not a constructor\n    at C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\routes\\auth.js:47:25\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-08-31 22:09:39"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:11:33"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:11:33"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:11:33"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:11:33"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:11:33"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:11:33"}
+{"level":"info","message":"User registered successfully: test@example.com","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"User logged in successfully: test@example.com","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"Profile created successfully","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"Skill created successfully","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"Project created successfully","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:12:23"}
+{"level":"info","message":"User registered successfully: ankitkumarrishu2911@gmail.com","service":"predusk-backend","timestamp":"2025-08-31 22:13:00"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:13:05"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:13:05"}
+{"level":"info","message":"Project created successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:02"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:02"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:09"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:09"}
+{"code":11000,"errorLabelSet":{},"errorResponse":{"code":11000,"errmsg":"E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }","index":0,"keyPattern":{"name":1},"keyValue":{"name":null}},"index":0,"keyPattern":{"name":1},"keyValue":{"name":null},"level":"error","message":"Error creating skill: E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }","service":"predusk-backend","stack":"MongoServerError: E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }\n    at InsertOneOperation.execute (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\insert.js:51:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async tryOperation (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\execute_operation.js:207:20)\n    at async executeOperation (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\execute_operation.js:75:16)\n    at async Collection.insertOne (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\collection.js:157:16)","timestamp":"2025-08-31 22:14:20"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:22"}
+{"code":11000,"errorLabelSet":{},"errorResponse":{"code":11000,"errmsg":"E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }","index":0,"keyPattern":{"name":1},"keyValue":{"name":null}},"index":0,"keyPattern":{"name":1},"keyValue":{"name":null},"level":"error","message":"Error creating skill: E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }","service":"predusk-backend","stack":"MongoServerError: E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }\n    at InsertOneOperation.execute (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\insert.js:51:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async tryOperation (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\execute_operation.js:207:20)\n    at async executeOperation (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\execute_operation.js:75:16)\n    at async Collection.insertOne (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\collection.js:157:16)","timestamp":"2025-08-31 22:14:31"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:55"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:14:55"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:45"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:45"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:45"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:45"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:45"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:50"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:50"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:50"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:50"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:50"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:53"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:53"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:54"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:15:54"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:49"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:50"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:50"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:50"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:50"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:50"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:50"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:53"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:53"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:53"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:53"}
+{"level":"info","message":"Profile retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:17:53"}
+{"level":"info","message":"User logged in successfully: ankitkumarrishu2911@gmail.com","service":"predusk-backend","timestamp":"2025-08-31 22:18:03"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:07"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:07"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:09"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:09"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:10"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:10"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:27"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:27"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:28"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:28"}
+{"code":11000,"errorLabelSet":{},"errorResponse":{"code":11000,"errmsg":"E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }","index":0,"keyPattern":{"name":1},"keyValue":{"name":null}},"index":0,"keyPattern":{"name":1},"keyValue":{"name":null},"level":"error","message":"Error creating skill: E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }","service":"predusk-backend","stack":"MongoServerError: E11000 duplicate key error collection: predusk_playground.skills index: name_1 dup key: { name: null }\n    at InsertOneOperation.execute (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\insert.js:51:19)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async tryOperation (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\execute_operation.js:207:20)\n    at async executeOperation (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\operations\\execute_operation.js:75:16)\n    at async Collection.insertOne (C:\\Users\\ankit\\Desktop\\Projects\\Predusk Tech_Assesment\\backend\\node_modules\\mongodb\\lib\\collection.js:157:16)","timestamp":"2025-08-31 22:18:46"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:18:48"}
+{"level":"info","message":"Profile deleted successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:07"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:10"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:10"}
+{"level":"info","message":"User logged in successfully: ankitkumarrishu2911@gmail.com","service":"predusk-backend","timestamp":"2025-08-31 22:19:19"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:23"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:23"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:27"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:27"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:30"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:19:30"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:24:46"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:24:46"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:24:46"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:24:46"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:24:46"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:24:46"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:26:33"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:26:33"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:26:33"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:26:33"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:26:33"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:26:33"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:27:17"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:27:17"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-08-31 22:27:17"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:28:52"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:28:52"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:28:52"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:28:52"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:28:52"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:28:52"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-08-31 22:29:58"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-08-31 22:29:58"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-08-31 22:29:58"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-08-31 22:29:58"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-08-31 22:29:58"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-08-31 22:29:58"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-09-01 01:51:47"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-09-01 01:51:47"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-09-01 01:51:47"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-09-01 01:51:47"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-09-01 01:51:48"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-09-01 01:51:48"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 01:52:19"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 01:52:19"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 01:52:27"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 01:52:27"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 01:52:34"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 01:52:34"}
+{"level":"info","message":"Connecting to MongoDB...","service":"predusk-backend","timestamp":"2025-09-01 02:00:00"}
+{"level":"info","message":"🚀 Server running on port 5000","service":"predusk-backend","timestamp":"2025-09-01 02:00:00"}
+{"level":"info","message":"🌍 Environment: development","service":"predusk-backend","timestamp":"2025-09-01 02:00:00"}
+{"level":"info","message":"📊 Database: mongodb://localhost:27017/predusk_playground","service":"predusk-backend","timestamp":"2025-09-01 02:00:00"}
+{"level":"info","message":"✅ MongoDB connected successfully","service":"predusk-backend","timestamp":"2025-09-01 02:00:00"}
+{"level":"info","message":"Database connection established","service":"predusk-backend","timestamp":"2025-09-01 02:00:00"}
+{"level":"info","message":"Skills retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 02:00:17"}
+{"level":"info","message":"Projects retrieved successfully","service":"predusk-backend","timestamp":"2025-09-01 02:00:17"}
